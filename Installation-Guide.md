@@ -3,7 +3,7 @@
 
 ## Requirements:
 * A Computer with the required [Samsung USB Drivers](https://developer.samsung.com/android-usb-driver)
-* [Odin3 ](https://odindownloader.com/wp-content/uploads/Odin3_v3.14.4.zip)
+* [Odin3 ](https://xdaforums.com/attachments/odin3-v3-14-1_3b_patched-zip.5158507/)
 * [ADB Platform Tools](https://dl.google.com/android/repository/platform-tools-latest-windows.zip)
 * A copy of ExtremeROM Nexus for your device [Releases](https://github.com/ExtremeXT/ExtremeROM/releases)
 * The phone itself (duh)
