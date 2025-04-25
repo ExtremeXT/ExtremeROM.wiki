@@ -5,6 +5,7 @@
 * A Computer with the required [Samsung USB Drivers](https://developer.samsung.com/android-usb-driver)
 * [Odin3 ](https://odindownloader.com/wp-content/uploads/Odin3_v3.14.4.zip)
 * [ADB Platform Tools](https://dl.google.com/android/repository/platform-tools-latest-windows.zip)
+* A copy of ExtremeROM Nexus for your device [Releases](https://github.com/ExtremeXT/ExtremeROM/releases)
 * The phone itself (duh)
 * A USB C cable with data support
 * A functional brain
@@ -26,7 +27,9 @@ When you flash stock with Odin put the HOME_CSC in CSC and put the latest OdinPa
 
 Once Odin says `Pass` carry on to the next step
 
+### Example on how your odin should look when flashing the TAR archives:
 
+![An example of how you flash the TAR archives with Odin](https://github.com/ExtremeXT/ExtremeROM/blob/fifteen/wiki-res/OdinExample.png)
 
 ## Reboot to TWRP
 
@@ -36,17 +39,25 @@ While the phone is still connected to the computer, hold the bixby button, power
 
 If you don't get into TWRP on your first try, turn it off and try again.
 
-
-
 ## Prepare for flashing
 
 Now that you are in TWRP, navigate to the wipe button, then press format data.
 
-Type yes into the promt with the provided on-screen keyboard.
+![Navigate to the wipe button](https://github.com/ExtremeXT/ExtremeROM/blob/fifteen/wiki-res/TWRPHomeWipe.png)
+![Press format data](https://github.com/ExtremeXT/ExtremeROM/blob/fifteen/wiki-res/WipeFormatData.png) 
+![Type in yes](https://github.com/ExtremeXT/ExtremeROM/blob/fifteen/wiki-res/FormatData.png)
+
+Type `yes` into the promt with the provided on-screen keyboard and press the tick button on the keyboard to reset.
 
 Go back to the TWRP home page and tap on wipe once again, then slide to factory reset.
 
+![Navigate to the wipe button](https://github.com/ExtremeXT/ExtremeROM/blob/fifteen/wiki-res/TWRPHomeWipe.png)
+![Slide to factory reset](https://github.com/ExtremeXT/ExtremeROM/blob/fifteen/wiki-res/Wipe.png)
+
 Now go back to the TWRP home page once again, Press reboot then recovery.
+
+![Tap on reboot](https://github.com/ExtremeXT/ExtremeROM/blob/fifteen/wiki-res/Reboot.png)
+![Reboot to recovery](https://github.com/ExtremeXT/ExtremeROM/blob/fifteen/wiki-res/RebootRecov.png)
 
 ## Repartitioning
 
