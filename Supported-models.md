@@ -23,7 +23,7 @@ S20 Ultra      (SM-G988B)                 `z3s`
 
 
 #
-## **Note20 Series:**
+## **Note20 Series**
 
 Note 20        (SM-N980F/SM-N981B)       `c1s`
 
