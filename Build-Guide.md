@@ -1,6 +1,8 @@
 
 # ExtremeROM Nexus Build Guide
 
+### _**Please note that for the Note 20 LTE and Note 20 Ultra LTE the script downloads the kernel for the 5G varient, for now just use the pre-built version if you own this device. The pre-built build can be found in [Releases](https://github.com/ExtremeXT/ExtremeROM/releases). This is hopefully just a temporary issue and should be fixed soon.**_
+
 Requirements:
 * Some kind of Linux PC (WSL may work, although be sure to use an EXT4 filesystem and a distro with f2fs support)
 * About 150gb of free space (on the pc)
