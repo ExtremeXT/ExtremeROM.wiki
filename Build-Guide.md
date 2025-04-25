@@ -25,7 +25,7 @@ After you have got all the dependencies to install, start off by cloning this Re
 
 `git clone --recurse-submodules https://github.com/ExtremeXT/ExtremeROM.git`
 
-**MAKE SURE THAT YOU HAVE ALL OF THE SUBMODULES**
+⚠️**MAKE SURE THAT YOU HAVE ALL OF THE SUBMODULES CLONED**
 
 ## Adding your information to GIT
 
