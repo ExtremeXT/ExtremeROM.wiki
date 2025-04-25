@@ -93,6 +93,23 @@ This can be done with the following commands
 
 Now Cleanup and you can build!
 
+## Fullscreen AOD
+
+If you want to build with the fullscreen AOD effect do the following (screenburn is not our problem)
+
+1. Open ExtremROM/targets/[Your Codename]/sff.sh
+
+2. Remove the following lines
+
+`# AOD`
+
+`SEC_FLOATING_FEATURE_LCD_CONFIG_AOD_BRIGHTNESS_ANIMATION=0`
+
+`SEC_FLOATING_FEATURE_LCD_CONFIG_AOD_FULLSCREEN=0`
+
+One blank line (doesn't matter if it's above or under)
+
+3. Now build as usual
 
 #
 Thats all for now :)
