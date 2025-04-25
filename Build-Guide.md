@@ -101,7 +101,9 @@ Now Cleanup and you can build!
 
 ## Fullscreen AOD
 
-If you want to build with the fullscreen AOD effect do the following (screenburn is not our problem)
+If you want to build with the fullscreen AOD effect do the following
+
+IF YOU GET SCREEN BURN-IN OR PERMANANT SCREEN DAMAGE FROM THIS IT IS NOT OUR PROBLEM, YOU ARE DOING THIS UNDER YOUR OWN WILL
 
 1. Open ExtremROM/targets/[Your Codename]/sff.sh
 
