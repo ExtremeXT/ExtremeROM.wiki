@@ -34,18 +34,18 @@ Emad for help with S10-specific fixes
 
 [Vince](https://github.com/vinceboberly) for help with kernel upstream
 
-[Oskar](https://github.com/osrott61-gh) for building alot during the testing phase
+[Oskar](https://github.com/osrott61-gh) for building a lot during the testing phase
 
 [Ve](https://github.com/Ve-roato) for building alot during the testing phase
 
-[Mesazane](https://github.com/Mesazane) for building alot during the testing phase
+[Mesazane](https://github.com/Mesazane) for building a lot during the testing phase
 
-[EndaDwagon](https://github.com/EndaDwagon) for building alot during the testing phase
+[EndaDwagon](https://github.com/EndaDwagon) for building a lot during the testing phase
 
-@april865 for ExtremeROM Nexus banner
+@april865 (Telegram) for ExtremeROM Nexus banner
 
 
-# _the testers_:
+# The Testers (Telegram):
 
 @osrott61 
 
