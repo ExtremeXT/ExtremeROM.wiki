@@ -1,1 +1,1 @@
-If you would like me to add any more mini-guides to this guide modifying your ExtremeROM Nexus build, feel free to pm me on Telegram (@EndaDwagon) and I will try my best to add it here!
+If you would like me to add anything to this wiki, feel free to message me on Telegram (@EndaDwagon) and I will try my best to add it here!
