@@ -35,6 +35,12 @@ After this add your email to GIT with the following command
 
 Replace [Your Email] with your email!
 
+After this add your name to GIT with the following command
+
+`git config --global user.name [Your name]`
+
+Replace [Your name] with your name!
+
 ## CD to the ExtremeROM Directory
 Now you can cd to your cloned ExtremeROM repo.
 
