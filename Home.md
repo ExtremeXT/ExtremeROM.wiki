@@ -6,7 +6,7 @@
 ## Quick-links to different parts of the wiki
 Build Guide [In progress]
 
-Supported Models [In progress]
+[Supported Models](https://github.com/ExtremeXT/ExtremeROM/wiki/Supported-models)
 
 Acknowledgements [In progress]
 
