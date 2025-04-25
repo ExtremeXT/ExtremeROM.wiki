@@ -27,7 +27,7 @@ When you flash stock with Odin put the HOME_CSC in CSC and put the latest OdinPa
 
 Once Odin says `Pass` carry on to the next step
 
-### Example on how your odin should look when flashing the TAR archives:
+⚠️ Example on how your odin should look when flashing the TAR archives:
 
 ![An example of how you flash the TAR archives with Odin](https://github.com/ExtremeXT/ExtremeROM/blob/fifteen/wiki-res/OdinExample.png)
 
@@ -141,7 +141,7 @@ When you flash stock with Odin put the HOME_CSC in CSC and put the latest OdinPa
 
 Once Odin says `Pass` carry on to the next step
 
-### Example on how your odin should look when flashing the TAR archives:
+⚠️ Example on how your odin should look when flashing the TAR archives:
 
 ![An example of how you flash the TAR archives with Odin](https://github.com/ExtremeXT/ExtremeROM/blob/fifteen/wiki-res/OdinExample.png)
 
