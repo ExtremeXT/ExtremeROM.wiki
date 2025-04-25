@@ -9,6 +9,8 @@
 
 ### [Build Guide](https://github.com/ExtremeXT/ExtremeROM/wiki/Build-Guide) [Developers Only]
 
+### Installation Method [In Progress]
+
 ### [Supported Models](https://github.com/ExtremeXT/ExtremeROM/wiki/Supported-models)
 
 Thats about it for now!
