@@ -1,0 +1,97 @@
+
+# ExtremeROM Nexus Build Guide
+
+Requirements:
+* Some kind of Linux PC (WSL may work, although be sure to use an EXT4 filesystem and a distro with f2fs support)
+* About 150gb of free space (on the pc)
+* Around 8gb of RAM (less may work I just haven't tested)
+* A functioning brain 
+
+
+This is Linux only, I recommend using Ubuntu 24.04 LTS for this guide.
+
+## Installing the required dependencies
+
+Firstly, start of by installing the required dependencies.
+
+`sudo apt update && sudo apt upgrade && sudo apt install -y attr ccache clang git golang libbrotli-dev libgtest-dev liblz4-dev libpcre2-dev libprotobuf-dev libunwind-dev libusb-1.0-0-dev libzstd-dev lld openjdk-11-jdk protobuf-compiler zip zipalign make cmake npm lz4 brotli patchelf`
+
+You may need to run this twice for it to install all of them successfully.
+
+## Clone this repo
+
+After you have got all the dependencies to install, start off by cloning this Repo with GIT
+
+`git clone --recurse-submodules https://github.com/ExtremeXT/ExtremeROM.git`
+
+**MAKE SURE THAT YOU HAVE ALL OF THE SUBMODULES**
+
+## Adding your information to GIT
+
+After this add your email to GIT with the following command
+
+`git config --global user.email [Your Email]`
+
+Replace [Your Email] with your email!
+
+## CD to the ExtremeROM Directory
+Now you can cd to your cloned ExtremeROM repo.
+
+`cd ExtremeROM`
+
+## Setup your build enviroment
+
+Now that you are in your ExtremeROM folder, Setup your build environment for the device you would like to build for.
+
+`. ./buildenv.sh [Codename]`
+
+If you are unsure of your codename, Please check with either `. ./buildenv.sh` or checking the [Supported Models](https://github.com/ExtremeXT/ExtremeROM/wiki/Supported-models) wiki.
+
+## Start building
+
+Now that your build environment is setup, you can start compiling it with the command below!
+
+`run_cmd make_rom`
+
+ExtremeROM Nexus should start building instantly, starting by downloading the firmwares, extracting them then making the ROM!
+
+Once it is done compiling, the output should be in ExtremeROM/out
+
+# Extras
+
+## Clean build
+
+If you would like to build for another device you can clean up your build enviroment ready for another device!
+
+This can be done with the following command 
+
+`unica cleanup work_dir apktool`
+
+## Odin Build
+
+If you would like to build for odin flashing, do the following steps to edit your config to do so!
+
+1. Go to ExtremeROM/target/<Your Codename>/config.sh
+2. Replace the `zip` on line 33 to `odin`
+3. From here, follow the build guide as normal!
+
+
+## Updating your clone after a commit
+
+If there has been a new commit to ExtremeROM Nexus and you would like to build according to this new update, instead of recloning you can make GIT pull the new changes
+
+This can be done with the following commands
+
+`git fetch origin`
+
+`git pull origin fifteen`
+
+`git submodule update --init --recursive`
+
+Now Cleanup and you can build!
+
+
+#
+Thats all for now :)
+
+made by enda in about an hour 
