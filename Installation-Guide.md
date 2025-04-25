@@ -12,7 +12,7 @@
 
 ### In this guide the S10 will be seperated from the S20/Note20 so that it is easier for the end user, if you would like to skip to your device use the sidebar located on the right.
 
-**⚠️ To complete this guide make sure you have your bootloader unlocked already, I will NOT be going over that in this guide.**
+**⚠️ To complete this guide make sure you have your bootloader unlocked already, If you have not done so yet, you can with [This guide](https://github.com/ExtremeXT/ExtremeROM/wiki/Bootloader-Unlock-Guide)**
 #
 Unfortunately you cannot dirty flash from other ports, although you can back up your data temporarily with [Samsung Smart Switch PC](https://www.samsung.com/global/download/smartswitchwin/) (This makes it like you never even erased it) 
 #
