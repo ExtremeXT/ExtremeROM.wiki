@@ -9,7 +9,7 @@
 
 ### [Build Guide](https://github.com/ExtremeXT/ExtremeROM/wiki/Build-Guide) [Developers Only]
 
-### Installation Method [In Progress]
+### [Installation Method](https://github.com/ExtremeXT/ExtremeROM/wiki/Installation-Guide) [In Progress]
 
 ### [Supported Models](https://github.com/ExtremeXT/ExtremeROM/wiki/Supported-models)
 
