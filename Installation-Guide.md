@@ -12,7 +12,7 @@
 
 ### In this guide the S10 will be seperated from the S20/Note20 so that it is easier for the end user, if you would like to skip to your device use the sidebar located on the right.
 
-### ⚠️ To complete this guide make sure you have your bootloader unlocked already, I will NOT be going over that in this guide.
+**⚠️ To complete this guide make sure you have your bootloader unlocked already, I will NOT be going over that in this guide.**
 #
 # Galaxy S10 Series (S10e, S10, S10+, S10 5G)
 
