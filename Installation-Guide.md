@@ -14,6 +14,8 @@
 
 **⚠️ To complete this guide make sure you have your bootloader unlocked already, I will NOT be going over that in this guide.**
 #
+Unfortunately you cannot dirty flash from other ports, although you can back up your data temporarily with [Samsung Smart Switch PC](https://www.samsung.com/global/download/smartswitchwin/) (This makes it like you never even erased it) 
+#
 # Galaxy S10 Series (S10e, S10, S10+, S10 5G)
 
 ## Restock your device
