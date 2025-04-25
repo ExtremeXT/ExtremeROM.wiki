@@ -10,7 +10,17 @@
 * A USB C cable with data support
 * A functional brain
 
+#
+
 ### In this guide the S10 will be seperated from the S20/Note20 so that it is easier for the end user, if you would like to skip to your device use the sidebar located on the right.
+
+## Direct Links To Guides 
+
+[S10 Series (S10e, S10, S10+, S10 5G)](https://github.com/ExtremeXT/ExtremeROM/wiki/Installation-Guide#galaxy-s10-series-s10e-s10-s10-s10-5g)
+
+[Galaxy S20/Note20 Series (S20, S20+, S20 Ultra, Note20, Note20 Ultra)](https://github.com/ExtremeXT/ExtremeROM/wiki/Installation-Guide#galaxy-s20note20-series-s20-s20-s20-ultra-note20-note20-ultra)
+
+#
 
 **⚠️ To complete this guide make sure you have your bootloader unlocked already, If you have not done so yet, you can with [This guide](https://github.com/ExtremeXT/ExtremeROM/wiki/Bootloader-Unlock-Guide)**
 #
