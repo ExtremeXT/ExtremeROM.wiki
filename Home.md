@@ -1,4 +1,4 @@
-![ExtremeROM Nexus banner](https://github.com/ExtremeXT/ExtremeROM/blob/fifteen/readme-res/banner.png)
+# ![ExtremeROM Nexus banner](https://github.com/ExtremeXT/ExtremeROM/blob/fifteen/readme-res/banner.png)
 
 # Welcome to the ExtremeROM Nexus wiki!
 
