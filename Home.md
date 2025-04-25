@@ -4,10 +4,11 @@
 
 
 ## Quick-links to different parts of the wiki
-### [Build Guide](https://github.com/ExtremeXT/ExtremeROM/wiki/Build-Guide)
-
-### [Supported Models](https://github.com/ExtremeXT/ExtremeROM/wiki/Supported-models)
 
 ### [Acknowledgements](https://github.com/ExtremeXT/ExtremeROM/wiki/Acknowledgements) [In progress]
+
+### [Build Guide](https://github.com/ExtremeXT/ExtremeROM/wiki/Build-Guide) [Developers Only]
+
+### [Supported Models](https://github.com/ExtremeXT/ExtremeROM/wiki/Supported-models)
 
 Thats about it for now!
