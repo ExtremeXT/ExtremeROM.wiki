@@ -8,6 +8,6 @@ Build Guide [In progress]
 
 [Supported Models](https://github.com/ExtremeXT/ExtremeROM/wiki/Supported-models)
 
-Acknowledgements [In progress]
+[Acknowledgements](https://github.com/ExtremeXT/ExtremeROM/wiki/Acknowledgements) [In progress]
 
 Thats about it for now!
