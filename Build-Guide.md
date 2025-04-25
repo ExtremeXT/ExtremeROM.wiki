@@ -1,7 +1,6 @@
 
 # ExtremeROM Nexus Build Guide
 
-### _**Please note that for the Note 20 LTE and Note 20 Ultra LTE the script downloads the kernel for the 5G varient, for now just use the pre-built version if you own this device. The pre-built build can be found in [Releases](https://github.com/ExtremeXT/ExtremeROM/releases). This is hopefully just a temporary issue and should be fixed soon.**_
 
 Requirements:
 * Some kind of Linux PC (WSL may work, although be sure to use an EXT4 filesystem and a distro with f2fs support)
@@ -71,10 +70,12 @@ This can be done with the following command
 
 ## Odin Build
 
+_**Please note that for the Exynos 990 LTE devices the script downloads the kernel for the 5G varient, for now just use the TWRP version if you own one of these devices. The pre-built build can be found in [Releases](https://github.com/ExtremeXT/ExtremeROM/releases). This is hopefully just a temporary issue and should be fixed soon.**_
+
 If you would like to build for odin flashing, do the following steps to edit your config to do so!
 
 1. Go to ExtremeROM/target/<Your Codename>/config.sh
-2. Replace the `zip` on line 33 to `odin`
+2. Replace the `zip` on the TARGET_INSTALL_METHOD line to `odin`
 3. From here, follow the build guide as normal!
 
 
