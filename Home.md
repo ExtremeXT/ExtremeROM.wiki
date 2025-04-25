@@ -7,6 +7,8 @@
 
 ### [Acknowledgements](https://github.com/ExtremeXT/ExtremeROM/wiki/Acknowledgements) [In progress]
 
+### [Bootloader Unlock Guide](https://github.com/ExtremeXT/ExtremeROM/wiki/Bootloader-Unlock-Guide)
+
 ### [Build Guide](https://github.com/ExtremeXT/ExtremeROM/wiki/Build-Guide) [Developers Only]
 
 ### [Installation Method](https://github.com/ExtremeXT/ExtremeROM/wiki/Installation-Guide)
