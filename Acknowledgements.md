@@ -45,7 +45,7 @@ Emad for help with S10-specific fixes
 @april865 for ExtremeROM Nexus banner
 
 
-# Aaaaand, also important, the testers:
+# _the testers_:
 
 @osrott61 
 
