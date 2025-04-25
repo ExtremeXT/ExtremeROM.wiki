@@ -12,7 +12,9 @@
 
 #
 
-### In this guide the S10 will be seperated from the S20/Note20 so that it is easier for the end user, if you would like to skip to your device use the sidebar located on the right.
+### In this guide the S10 will be seperated from the S20/Note20 so that it is easier for the end user, if you would like to skip to your device use the sidebar located on the right or the links below
+
+#
 
 ## Direct Links To Guides 
 
