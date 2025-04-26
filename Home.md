@@ -11,6 +11,8 @@
 
 ### [Build Guide](https://github.com/ExtremeXT/ExtremeROM/wiki/Build-Guide) [Developers Only]
 
+### [Issue Template](https://github.com/ExtremeXT/ExtremeROM/wiki/Issue-Template) [Not Yet Implimented]
+
 ### [Installation Method](https://github.com/ExtremeXT/ExtremeROM/wiki/Installation-Guide)
 
 ### [Supported Models](https://github.com/ExtremeXT/ExtremeROM/wiki/Supported-models)
