@@ -8,9 +8,9 @@
 
 Firstly, Open settings
 
-Then, go down the page displayed, and select About Phone, then hit the Software information tab. 
+Then, select About Phone, then hit the Software information tab. 
 
-Next, tap on the Build Number icon 7 times to activate developer mode on your device. 
+Next, tap on the Build Number 7 times to activate developer mode on your device. 
 
 ## Enable OEM Unlocking
 
