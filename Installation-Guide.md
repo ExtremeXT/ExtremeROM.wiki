@@ -33,6 +33,8 @@ Unfortunately you cannot dirty flash from other ports, although you can back up 
 ## Restock your device
 Firstly, Please flash the latest stock ROM on your device with Odin3.
 
+💡 If you are unsure as to where you can get your stock firmware from, use either [Samfw](https://samfw.com) or [Bifrost](https://github.com/zacharee/SamloaderKotlin/releases/)
+
 When you flash stock with Odin put the HOME_CSC in CSC and put the latest OdinPack TAR Archive in USERDATA slot
 
 ⚠️ Make sure that your Odin looks like this with all the files in it (S20 Ultra used here as an example, but it is the same throughout devices.)
@@ -59,9 +61,10 @@ Now that you are in TWRP, navigate to the wipe button, then press format data.
 
 ![Navigate to the wipe button](https://github.com/ExtremeXT/ExtremeROM/blob/fifteen/wiki-res/TWRPHomeWipe.png)
 ![Press format data](https://github.com/ExtremeXT/ExtremeROM/blob/fifteen/wiki-res/WipeFormatData.png) 
-![Type in yes](https://github.com/ExtremeXT/ExtremeROM/blob/fifteen/wiki-res/FormatData.png)
 
 Type `yes` into the promt with the provided on-screen keyboard and press the tick button on the keyboard to reset.
+
+![Type in yes](https://github.com/ExtremeXT/ExtremeROM/blob/fifteen/wiki-res/FormatData.png)
 
 Go back to the TWRP home page and tap on wipe once again, then slide to factory reset.
 
@@ -80,6 +83,7 @@ Now that you're back in TWRP do the following steps
 Start off by going into Advanced --> ADB Sideload and swipe to start ADB Sideload 
 
 ![TWRP Home with Advanced boxxed](https://github.com/ExtremeXT/ExtremeROM/blob/fifteen/wiki-res/TWRPHomeAdvanced.png)
+![TWRP Advanced Page](https://github.com/ExtremeXT/ExtremeROM/blob/fifteen/wiki-res/Advanced.png)
 ![Swipe to start adb sideload](https://github.com/ExtremeXT/ExtremeROM/blob/fifteen/wiki-res/ADBSideload.png)
 
 Once you have started ADB sideload it should look like this
@@ -115,6 +119,7 @@ This is pretty much the same as the repartitioning step but we don't have to fla
 Go into Advanced --> ADB Sideload and swipe to start ADB Sideload 
 
 ![TWRP Home with Advanced boxxed](https://github.com/ExtremeXT/ExtremeROM/blob/fifteen/wiki-res/TWRPHomeAdvanced.png)
+![TWRP Advanced Page](https://github.com/ExtremeXT/ExtremeROM/blob/fifteen/wiki-res/Advanced.png)
 ![Swipe to start adb sideload](https://github.com/ExtremeXT/ExtremeROM/blob/fifteen/wiki-res/ADBSideload.png)
 
 Once you have started ADB sideload it should look like this
@@ -149,6 +154,8 @@ Once the zip is finished installing press "Reboot System" and you're good to go!
 ## Restock your device
 Firstly, Please flash the latest stock ROM on your device with Odin3.
 
+💡 If you are unsure as to where you can get your stock firmware from, use either [Samfw](https://samfw.com) or [Bifrost](https://github.com/zacharee/SamloaderKotlin/releases/)
+
 When you flash stock with Odin put the HOME_CSC in CSC and put the latest OdinPack TAR Archive in USERDATA slot
 
 ⚠️ Make sure that your Odin looks like this with all the files in it (S20 Ultra used here as an example, but it is the same throughout devices.)
@@ -175,9 +182,10 @@ Now that you are in TWRP, navigate to the wipe button, then press format data.
 
 ![Navigate to the wipe button](https://github.com/ExtremeXT/ExtremeROM/blob/fifteen/wiki-res/TWRPHomeWipe.png)
 ![Press format data](https://github.com/ExtremeXT/ExtremeROM/blob/fifteen/wiki-res/WipeFormatData.png) 
-![Type in yes](https://github.com/ExtremeXT/ExtremeROM/blob/fifteen/wiki-res/FormatData.png)
 
 Type `yes` into the promt with the provided on-screen keyboard and press the tick button on the keyboard to reset.
+
+![Type in yes](https://github.com/ExtremeXT/ExtremeROM/blob/fifteen/wiki-res/FormatData.png)
 
 Go back to the TWRP home page and tap on wipe once again, then slide to factory reset.
 
@@ -196,6 +204,7 @@ Now that your device is properly reset and ready for this ROM, we can now instal
 Start of by going into Advanced --> ADB Sideload and swipe to start ADB Sideload 
 
 ![TWRP Home with Advanced boxxed](https://github.com/ExtremeXT/ExtremeROM/blob/fifteen/wiki-res/TWRPHomeAdvanced.png)
+![TWRP Advanced Page](https://github.com/ExtremeXT/ExtremeROM/blob/fifteen/wiki-res/Advanced.png)
 ![Swipe to start adb sideload](https://github.com/ExtremeXT/ExtremeROM/blob/fifteen/wiki-res/ADBSideload.png)
 
 Once you have started ADB sideload it should look like this
