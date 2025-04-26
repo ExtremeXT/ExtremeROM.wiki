@@ -1,7 +1,8 @@
 # ![ExtremeROM Nexus banner](https://github.com/ExtremeXT/ExtremeROM/blob/fifteen/readme-res/banner.png)
 
-# Welcome to the ExtremeROM Nexus wiki!
+# Welcome to the ExtremeROM Nexus wiki! 📖
 
+# All ExtremeROM Nexus related docs will be stored here!
 
 ## Quick-links to different parts of the wiki
 
