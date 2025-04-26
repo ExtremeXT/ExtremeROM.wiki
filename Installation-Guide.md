@@ -102,7 +102,9 @@ Now that you have that command prompt open, type in `adb sideload ` and then dra
 
 After the repartitioner is complete, your device should reboot back to recovery.
 
-Repeat these steps from here again but with the cleaner file.
+Repeat these steps from [here](https://github.com/ExtremeXT/ExtremeROM/wiki/Installation-Guide#repartitioning-and-cleaning) again but with the cleaner file.
+
+Once the cleaner is complete, you are ready to proceed to the next step.
 
 ## Installing the ROM 
 
