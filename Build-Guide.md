@@ -4,8 +4,8 @@
 
 Requirements:
 * Some kind of Linux PC (WSL may work, although be sure to use an EXT4 filesystem and a distro with f2fs support)
-* About 150gb of free space (on the pc)
-* Around 8gb of RAM (less may work I just haven't tested)
+* About 150GB of free space (on the pc)
+* Around 8GB of RAM (less may work I just haven't tested)
 * A functioning brain 
 
 
@@ -25,7 +25,7 @@ After you have got all the dependencies to install, start off by cloning this Re
 
 `git clone --recurse-submodules https://github.com/ExtremeXT/ExtremeROM.git`
 
-⚠️**MAKE SURE THAT YOU HAVE ALL OF THE SUBMODULES CLONED**
+⚠️** MAKE SURE THAT YOU HAVE ALL OF THE SUBMODULES CLONED**
 
 ## Adding your information to GIT
 
