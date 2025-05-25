@@ -4,7 +4,7 @@
 
 ## Quick-links to different parts of the wiki
 
-### [Acknowledgements](https://github.com/ExtremeXT/ExtremeROM/wiki/Acknowledgements) [In progress]
+### [Acknowledgements](https://github.com/ExtremeXT/ExtremeROM/wiki/Acknowledgements)
 
 ### [Bootloader Unlock Guide](https://github.com/ExtremeXT/ExtremeROM/wiki/Bootloader-Unlock-Guide)
 
