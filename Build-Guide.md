@@ -15,7 +15,9 @@ This is Linux only, I recommend using Ubuntu 24.04 LTS for this guide.
 
 Firstly, start of by installing the required dependencies.
 
-`sudo apt update && sudo apt upgrade && sudo apt install -y attr ccache clang git golang libbrotli-dev libgtest-dev liblz4-dev libpcre2-dev libprotobuf-dev libunwind-dev libusb-1.0-0-dev libzstd-dev lld openjdk-11-jdk protobuf-compiler zip zipalign make cmake npm lz4 brotli patchelf curl`
+```bash
+sudo apt update && sudo apt upgrade && sudo apt install -y attr ccache clang git golang libbrotli-dev libgtest-dev liblz4-dev libpcre2-dev libprotobuf-dev libunwind-dev libusb-1.0-0-dev libzstd-dev lld openjdk-11-jdk protobuf-compiler zip zipalign make cmake npm lz4 brotli patchelf curl
+```
 
 You may need to run this twice for it to install all of them successfully.
 
@@ -23,7 +25,9 @@ You may need to run this twice for it to install all of them successfully.
 
 After you have got all the dependencies to install, start off by cloning this Repo with GIT
 
-`git clone --recurse-submodules https://github.com/ExtremeXT/ExtremeROM.git`
+```bash
+git clone --recurse-submodules https://github.com/ExtremeXT/ExtremeROM.git
+```
 
 ⚠️ **MAKE SURE THAT YOU HAVE ALL OF THE SUBMODULES CLONED**
 
@@ -31,26 +35,34 @@ After you have got all the dependencies to install, start off by cloning this Re
 
 After this add your email to GIT with the following command
 
-`git config --global user.email [Your Email]`
+```bash
+git config --global user.email [Your Email]
+```
 
 Replace [Your Email] with your email!
 
 After this add your name to GIT with the following command
 
-`git config --global user.name [Your name]`
+```bash
+git config --global user.name [Your name]
+```
 
 Replace [Your name] with your name!
 
 ## CD to the ExtremeROM Directory
 Now you can cd to your cloned ExtremeROM repo.
 
-`cd ExtremeROM`
+```bash
+cd ExtremeROM
+```
 
 ## Setup your build enviroment
 
 Now that you are in your ExtremeROM folder, Setup your build environment for the device you would like to build for.
 
-`. ./buildenv.sh [Codename]`
+```bash
+source ./buildenv.sh [Codename]
+```
 
 If you are unsure of your codename, Please check with either `. ./buildenv.sh` or checking the [Supported Models](https://github.com/ExtremeXT/ExtremeROM/wiki/Supported-models) wiki.
 
@@ -58,7 +70,9 @@ If you are unsure of your codename, Please check with either `. ./buildenv.sh` o
 
 Now that your build environment is setup, you can start compiling it with the command below!
 
-`run_cmd make_rom`
+```bash
+run_cmd make_rom
+```
 
 ExtremeROM Nexus should start building instantly, starting by downloading the firmwares, extracting them then making the ROM!
 
@@ -72,7 +86,9 @@ If you would like to build for another device you can clean up your build enviro
 
 This can be done with the following command 
 
-`unica cleanup work_dir apktool`
+```bash
+unica cleanup work_dir apktool
+```
 
 ## Odin Build
 
@@ -91,11 +107,17 @@ If there has been a new commit to ExtremeROM Nexus and you would like to build a
 
 This can be done with the following commands
 
-`git fetch origin`
+```bash
+git fetch origin
+```
 
-`git pull origin fifteen`
+```bash
+git pull origin fifteen
+```
 
-`git submodule update --init --recursive`
+```bash
+git submodule update --init --recursive
+```
 
 Now Cleanup and you can build!
 
