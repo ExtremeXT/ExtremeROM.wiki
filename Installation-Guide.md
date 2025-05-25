@@ -39,13 +39,11 @@ When you flash stock with Odin put the HOME_CSC in CSC and put the latest OdinPa
 
 ⚠️ Make sure that your Odin looks like this with all the files in it (S20 Ultra used here as an example, but it is the same throughout devices.)
 
+![An example of how you flash the TAR archives with Odin](https://github.com/ExtremeXT/ExtremeROM/blob/fifteen/wiki-res/OdinExample.png)
+
 💡 Tip: to save time, turn off Auto Reboot in the options tab in Odin
 
 Once Odin says `Pass` carry on to the next step
-
-⚠️ Example on how your odin should look when flashing the TAR archives:
-
-![An example of how you flash the TAR archives with Odin](https://github.com/ExtremeXT/ExtremeROM/blob/fifteen/wiki-res/OdinExample.png)
 
 ## Reboot to TWRP
 
@@ -160,13 +158,11 @@ When you flash stock with Odin put the HOME_CSC in CSC and put the latest OdinPa
 
 ⚠️ Make sure that your Odin looks like this with all the files in it (S20 Ultra used here as an example, but it is the same throughout devices.)
 
+![An example of how you flash the TAR archives with Odin](https://github.com/ExtremeXT/ExtremeROM/blob/fifteen/wiki-res/OdinExample.png)
+
 💡 Tip: to save time, turn off Auto Reboot in the options tab in Odin
 
 Once Odin says `Pass` carry on to the next step
-
-⚠️ Example on how your odin should look when flashing the TAR archives:
-
-![An example of how you flash the TAR archives with Odin](https://github.com/ExtremeXT/ExtremeROM/blob/fifteen/wiki-res/OdinExample.png)
 
 ## Reboot to TWRP
 
