@@ -2,20 +2,21 @@
 
 ## Bug Reporting
 
-### Title: `[Report] [Bug] <Breif summary of bug>`
+### Title: ``` [Report] [Bug] <Breif summary of bug>```
 
-`Description of the Bug:`
+```
+Description of the Bug:
 
-`Follow in the following:`
+Follow in the following:
 
-`Model:`
+Model:
 
-`Device:`
+Device:
 
-`How to replicate the bug:`
+How to replicate the bug:
 
-`Screenshots (If possible):`
-
+Screenshots (If possible):
+```
 If possible also attach logs of the bug
 
 When you put the Issue in please also issue a label onto it so our team can get to it right away!
@@ -26,11 +27,13 @@ When you put the Issue in please also issue a label onto it so our team can get 
 
 ### Title: `[Request] [Feature] <name of feature>`
 
-`Description of the Feature:`
+```
+Description of the Feature:
 
-`Possible Visualization`
+Possible Visualization
 
-`Where you got the ideaw from`
+Where you got the idea from
+```
 
 
 If said feature is like a major change, we probably wont do it.
