@@ -26,7 +26,7 @@
 
 **⚠️ To complete this guide make sure you have your bootloader unlocked already, If you have not done so yet, you can with [This guide](https://github.com/ExtremeXT/ExtremeROM/wiki/Bootloader-Unlock-Guide)**
 #
-Unfortunately you cannot dirty flash from other ports, although you can back up your data temporarily with [Samsung Smart Switch PC](https://www.samsung.com/global/download/smartswitchwin/) (This makes it like you never even erased it) 
+Unfortunately you cannot dirty flash from other ports, although you can back up your data temporarily with [Samsung Smart Switch PC](https://apps.microsoft.com/detail/9nh4f7j77cpd?hl=ru-ru&gl=US) (This makes it like you never even erased it) 
 #
 # Galaxy S10 Series (S10e, S10, S10+, S10 5G)
 
