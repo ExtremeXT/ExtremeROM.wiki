@@ -92,7 +92,7 @@ unica cleanup work_dir apktool
 
 ## Odin Build
 
-_**Please note that for the Exynos 990 LTE devices the script downloads the kernel for the 5G varient, for now just use the TWRP version if you own one of these devices. The pre-built build can be found in [Releases](https://github.com/ExtremeXT/ExtremeROM/releases). This is hopefully just a temporary issue and should be fixed soon.**_
+_**Please note that for the Exynos 990 LTE devices the script downloads the kernel for the 5G variant, for now just use the TWRP version if you own one of these devices. The pre-built build can be found in [Releases](https://github.com/ExtremeXT/ExtremeROM/releases). This is hopefully just a temporary issue and should be fixed soon.**_
 
 If you would like to build for odin flashing, do the following steps to edit your config to do so!
 
