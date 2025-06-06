@@ -105,18 +105,10 @@ If you would like to build for odin flashing, do the following steps to edit you
 
 If there has been a new commit to ExtremeROM Nexus and you would like to build according to this new update, instead of recloning you can make GIT pull the new changes
 
-This can be done with the following commands
+This can be done with the following command
 
 ```bash
-git fetch origin
-```
-
-```bash
-git pull origin fifteen
-```
-
-```bash
-git submodule update --init --recursive
+git fetch origin && git pull origin fifteen && git submodule update --init --recursive
 ```
 
 Now Cleanup and you can build!
