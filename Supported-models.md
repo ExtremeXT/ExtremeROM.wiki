@@ -15,7 +15,7 @@ S10 5G         (SM-G977B)                 `beyondx`
 #
 ## **S20 Series**
 
-S20 FE         (SM-G780F)                 `r8s`
+S20 FE         (SM-G780F)                 `r8s`  (Currently **NOT** Released)
 
 S20            (SM-G980F/SM-G981B)        `x1s`
 
@@ -50,9 +50,9 @@ S22 Plus       (SM-S906B)                `g0s`
 S22 Ultra      (SM-S908B)                `b0s`
 
 #
-## **S23 Series**
+## **S23 Series (Currently just a thought.)**
 
-S23 FE         (SM-S711B)                `r11s` (Currently just a thought.)
+S23 FE         (SM-S711B)                `r11s` 
 
 #
 ### Korean varients S10e-S20 Ultra also work but we cannot rely on their stability.
