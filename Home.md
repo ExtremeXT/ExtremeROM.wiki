@@ -12,6 +12,8 @@
 
 ### [Build Guide](https://github.com/ExtremeXT/ExtremeROM/wiki/Build-Guide) [Developers Only]
 
+### [Capture Logs Guide](https://github.com/ExtremeXT/ExtremeROM/wiki/Capture-logs)
+
 ### [Issue Template](https://github.com/ExtremeXT/ExtremeROM/wiki/Issue-Template) [Not Yet Implimented]
 
 ### [Installation Guide](https://github.com/ExtremeXT/ExtremeROM/wiki/Installation-Guide)
