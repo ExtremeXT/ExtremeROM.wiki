@@ -15,12 +15,13 @@ S10 5G         (SM-G977B)                 `beyondx`
 #
 ## **S20 Series**
 
+S20 FE         (SM-G780F)                 `r8s`
+
 S20            (SM-G980F/SM-G981B)        `x1s`
 
 S20+           (SM-G985F/SM-G986B)        `y2s`
 
 S20 Ultra      (SM-G988B)                 `z3s`
-
 
 #
 ## **Note20 Series**
@@ -28,10 +29,34 @@ S20 Ultra      (SM-G988B)                 `z3s`
 Note 20        (SM-N980F/SM-N981B)       `c1s`
 
 Note 20 Ultra  (SM-N985F/SM-N986B)       `c2s`
+#
+## **S21 Series (Currently not released.)**
+
+S21 FE         (SM-G980E)                `r9s`
+
+S21            (SM-G991B)                `o1s`
+
+S21 Plus       (SM-G998B)                `t2s`
+
+S21 Ultra      (SM-G998B)                `p3s`
 
 #
-All LTE models are also supported
+## **S22 Series (Not currently in the build system.)** 
+
+S22            (SM-S901B)                `r0s`
+
+S22 Plus       (SM-S906B)                `g0s`
+
+S22 Ultra      (SM-S908B)                `b0s`
+
+#
+## **S23 Series**
+
+S23 FE         (SM-S711B)                `r11s` (Currently just a thought.)
+
+#
+### Korean varients S10e-S20 Ultra also work but we cannot rely on their stability.
 #
 
-IF YOUR DEVICE ISNT HERE, ITS MOST LIKELY NOT SUPPORTED
+## IF YOUR DEVICE ISNT HERE, IT IS <ins>NOT</ins> SUPPORTED BY EXTREMEROM.
 
