@@ -54,6 +54,12 @@ S22 Ultra      (SM-S908B)                `b0s`
 
 S23 FE         (SM-S711B)                `r11s` 
 
+S23            (SM-S911B)                `dm1q`
+
+S23 Plus       (SM-S916B)                `dm2q`
+
+S23 Ultra      (SM-S918B)                `dm3q`
+
 #
 ### Korean varients S10e-S20 Ultra also work but we cannot rely on their stability.
 #
