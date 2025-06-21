@@ -37,7 +37,7 @@ Firstly, Please flash the latest stock Bootloader (BL) and Modem (CP) on your de
 
 💡 If you are unsure as to where you can get your stock firmware from, we recommend [Samfw](https://samfw.com).
 
-⚠️ Make sure that your Odin looks like this with all the files in it (S23 Ultra used here as an example, but it is the same throughout devices.)
+⚠️ Make sure that your Odin looks like this with all the files in it (S23+ used here as an example, but it is the same throughout devices.)
 
 ⚠️ Be sure to flash the Odinpack for your device in the HOME_CSC slot
 
@@ -156,7 +156,7 @@ Firstly, Please flash the latest stock Bootloader (BL) and Modem (CP) on your de
 
 💡 If you are unsure as to where you can get your stock firmware from, we recommend [Samfw](https://samfw.com).
 
-⚠️ Make sure that your Odin looks like this with all the files in it (S23 Ultra used here as an example, but it is the same throughout devices.)
+⚠️ Make sure that your Odin looks like this with all the files in it (S23+ used here as an example, but it is the same throughout devices.)
 
 ⚠️ Be sure to flash the Odinpack for your device in the HOME_CSC slot
 
@@ -239,7 +239,7 @@ Firstly, Please flash the latest stock Bootloader (BL) and Modem (CP) on your de
 
 💡 If you are unsure as to where you can get your stock firmware from, we recommend [Samfw](https://samfw.com).
 
-⚠️ Make sure that your Odin looks like this with all the files in it (S23 Ultra used here as an example, but it is the same throughout devices.)
+⚠️ Make sure that your Odin looks like this with all the files in it (S23+ used here as an example, but it is the same throughout devices.)
 
 ⚠️ Be sure to flash the Odinpack for your device in the HOME_CSC slot
 
