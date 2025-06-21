@@ -8,8 +8,6 @@
 
 ### [Bootloader Unlock Guide](https://github.com/ExtremeXT/ExtremeROM/wiki/Bootloader-Unlock-Guide)
 
-### [Bypass Play Integrity](https://github.com/ExtremeXT/ExtremeROM/wiki/How-To-hide-root-pass-Play-integrity) [In progress]
-
 ### [Build Guide](https://github.com/ExtremeXT/ExtremeROM/wiki/Build-Guide) [Developers Only]
 
 ### [Capture Logs Guide](https://github.com/ExtremeXT/ExtremeROM/wiki/Capture-logs)
