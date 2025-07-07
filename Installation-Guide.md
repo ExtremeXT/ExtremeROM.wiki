@@ -143,6 +143,8 @@ Now that you have that command prompt open, type in `adb sideload ` and then dra
 
  
 
+**For version 2.0 only : Please also flash the Hotfix file that was sent in the [Telegram Group](https://t.me/ExtremeROM) to avoid random bootloops!**
+
 After this you're all done!
 
 Once the zip is finished installing press "Reboot System" and you're good to go!
@@ -223,7 +225,7 @@ Now that you have that command prompt open, type in `adb sideload ` and then dra
 
 ![Installation GIF tutorial](https://github.com/ExtremeXT/ExtremeROM/blob/fifteen/wiki-res/ADBSideloadTutorialGIF.gif)
 
-
+Don't forget to flash this file in sideload too
  
 
 After this you're all done!
