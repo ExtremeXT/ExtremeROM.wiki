@@ -43,7 +43,8 @@ S21 Ultra      (SM-G998B)                `p3s`
 #
 
 #
-### Korean varients for S10 and S21 series also work but we cannot guarantee their stability.
+### Korean S10 may also work but we cannot guarantee their stability.
+### Korean S21 is NOT supported.
 #
 
 ## IF YOUR DEVICE ISNT HERE, IT IS <ins>NOT</ins> SUPPORTED BY EXTREMEROM.
