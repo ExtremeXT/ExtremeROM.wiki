@@ -32,14 +32,9 @@ A big thanks goes to the following for their invaluable contributions in no part
 
 # Testers
 
-- **[Dupa](https://github.com/dupazlasu)**
-- **[Dupa](https://github.com/dupazlasu)**
-- **[Dupa](https://github.com/dupazlasu)**
-- **[Dupa](https://github.com/dupazlasu)**
-- **[Dupa](https://github.com/dupazlasu)**
-- **[Dupa](https://github.com/dupazlasu)**
-- **[Dupa](https://github.com/dupazlasu)**
-- **[Dupa](https://github.com/dupazlasu)**
+- **[osrott61-gh](https://github.com/osrott61-gh)**
+- **[Vlad](https://github.com/vlad1-1)**
+- **[EndaDwagon](https://github.com/EndaDwagon)**
 - **[Dupa](https://github.com/dupazlasu)**
 
 
