@@ -1,1 +1,1 @@
-If you would like me to add anything to this wiki, feel free to message me on Telegram (@EndaDwagon) and I will try my best to add it here!
+If you would like us to add anything to this wiki, feel free to message us via Discussions (ping either @osrott61-gh or @EndaDwagon) and we will try our best to add it here!
