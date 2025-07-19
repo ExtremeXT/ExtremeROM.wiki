@@ -39,9 +39,15 @@ S21            (SM-G991B)                `o1s`
 S21 Plus       (SM-G996B)                `t2s`
 
 S21 Ultra      (SM-G998B)                `p3s`
-
 #
+## **S22 Series**
 
+S22            (SM-S901B)                `r0s`
+
+S22+           (SM-S906B)                `g0s`
+
+S22 Ultra      (SM-S908B)                `b0s`
+#
 #
 ### Korean S10 may also work but we cannot guarantee their stability.
 ### Korean S21 is NOT supported.
