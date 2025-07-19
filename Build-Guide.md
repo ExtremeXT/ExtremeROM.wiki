@@ -113,26 +113,6 @@ git fetch origin && git pull origin fifteen && git submodule update --init --rec
 
 Now Cleanup and you can build!
 
-## Fullscreen AOD
-
-If you want to build with the fullscreen AOD effect do the following
-
-IF YOU GET SCREEN BURN-IN OR PERMANANT SCREEN DAMAGE FROM THIS IT IS NOT OUR PROBLEM, YOU ARE DOING THIS UNDER YOUR OWN WILL
-
-1. Open ExtremROM/targets/[Your Codename]/sff.sh
-
-2. Remove the following lines
-
-`# AOD`
-
-`SEC_FLOATING_FEATURE_LCD_CONFIG_AOD_BRIGHTNESS_ANIMATION=0`
-
-`SEC_FLOATING_FEATURE_LCD_CONFIG_AOD_FULLSCREEN=0`
-
-One blank line (doesn't matter if it's above or under)
-
-3. Now build as usual
-
 #
 Thats all for now :)
 
