@@ -36,6 +36,9 @@ A big thanks goes to the following for their invaluable contributions in no part
 - **[Vlad](https://github.com/vlad1-1)**
 - **[EndaDwagon](https://github.com/EndaDwagon)**
 - **[Dupa](https://github.com/dupazlasu)**
+- **[Im Mohammeeed](https://github.com/immohammeeed)**
+- **[habibi](https://github.com/oofkodkskkskkks)**
+
 
 
 
