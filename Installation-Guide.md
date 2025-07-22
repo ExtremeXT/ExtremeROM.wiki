@@ -12,7 +12,7 @@
 
 #
 
-### In this guide the S10 Series will be seperated from the S20/Note20/S21 Series so that it is easier for the end user, if you would like to skip to your device use the sidebar located on the right or the links below
+### In this guide the Galaxy S10 Series will be seperated from the Galaxy S20, Note20 and Galaxy S21 Series so that it is easier for the end user, if you would like to skip to your device use the sidebar located on the right or the links below
 
 #
 
