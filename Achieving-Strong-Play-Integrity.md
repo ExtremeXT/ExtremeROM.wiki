@@ -35,5 +35,5 @@ Once you have all the requirements downloaded, follow onto the next step
 
 Now that all of your modules are downloaded, open the KernelSU Next app that comes bundled with ExtremeROM
 
-Once you have it opened, navigate to the "Module" tab on the bottom of the screen
+Once you have it opened, navigate to the "Module" tab on the bottom of the screen and tap install
 
