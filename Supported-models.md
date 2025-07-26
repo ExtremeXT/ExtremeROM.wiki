@@ -48,10 +48,14 @@ S22+           (SM-S906B)                `g0s`
 
 S22 Ultra      (SM-S908B)                `b0s`
 #
+## **S23 Series**
+
+S23 FE         (SM-S711B)                `r11s` (On the way)
+
 #
 ### Korean S10 may also work but we cannot guarantee their stability.
-### Korean S21 is NOT supported.
+### Korean S21 is NOT supported yet.
 #
 
-## IF YOUR DEVICE ISNT HERE, IT IS <ins>NOT</ins> SUPPORTED BY EXTREMEROM.
+## IF YOUR DEVICE ISNT HERE, IT IS <ins>NOT</ins> SUPPORTED BY EXTREMEROM OFFICIALLY.
 
