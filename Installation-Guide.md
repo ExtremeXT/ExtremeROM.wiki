@@ -41,7 +41,7 @@ Firstly, Please flash the latest stock Bootloader (BL) and Modem (CP) on your de
 
 ⚠️ Make sure that your Odin looks like this with all the files in it (S23+ used here as an example, but it is the same throughout devices.)
 
-⚠️ Be sure to flash the Odinpack for your device in the HOME_CSC slot
+⚠️ Be sure to flash the Odinpack for your device in the USERDATA slot
 
 ![An example of how you flash the TAR archives with Odin](https://github.com/ExtremeXT/ExtremeROM/blob/fifteen/wiki-res/odin-example3.jpg)
 
@@ -162,7 +162,7 @@ Firstly, Please flash the latest stock Bootloader (BL) and Modem (CP) on your de
 
 ⚠️ Make sure that your Odin looks like this with all the files in it (S23+ used here as an example, but it is the same throughout devices.)
 
-⚠️ Be sure to flash the Odinpack for your device in the HOME_CSC slot
+⚠️ Be sure to flash the Odinpack for your device in the USERDATA slot
 
 ![An example of how you flash the TAR archives with Odin](https://github.com/ExtremeXT/ExtremeROM/blob/fifteen/wiki-res/odin-example3.jpg)
 
@@ -245,7 +245,7 @@ Firstly, Please flash the latest stock Bootloader (BL) and Modem (CP) on your de
 
 ⚠️ Make sure that your Odin looks like this with all the files in it (S23+ used here as an example, but it is the same throughout devices.)
 
-⚠️ Be sure to flash the Odinpack for your device in the HOME_CSC slot
+⚠️ Be sure to flash the Odinpack for your device in the USERDATA slot
 
 ![An example of how you flash the TAR archives with Odin](https://github.com/ExtremeXT/ExtremeROM/blob/fifteen/wiki-res/odin-example3.jpg)
 
@@ -328,7 +328,7 @@ Firstly, Please flash the latest stock Bootloader (BL) and Modem (CP) on your de
 
 ⚠️ Make sure that your Odin looks like this with all the files in it (S23+ used here as an example, but it is the same throughout devices.)
 
-⚠️ Be sure to flash the Odinpack for your device in the HOME_CSC slot
+⚠️ Be sure to flash the Odinpack for your device in the USERDATA slot
 
 ![An example of how you flash the TAR archives with Odin](https://github.com/ExtremeXT/ExtremeROM/blob/fifteen/wiki-res/odin-example3.jpg)
 
