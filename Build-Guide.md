@@ -87,7 +87,7 @@ If you would like to build for another device you can clean up your build enviro
 This can be done with the following command 
 
 ```bash
-run_cmd cleanup work_dir apktool kernel_tmp_dir
+run_cmd cleanup work_dir apktool
 ```
 
 ## Odin Build
