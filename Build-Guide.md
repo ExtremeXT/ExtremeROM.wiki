@@ -71,7 +71,7 @@ If you are unsure of your codename, Please check with either `. ./buildenv.sh` o
 Now that your build environment is setup, you can start compiling it with the command below!
 
 ```bash
-run_cmd make_rom
+erom make_rom
 ```
 
 ExtremeROM Nexus should start building instantly, starting by downloading the firmwares, extracting them then making the ROM!
@@ -87,7 +87,7 @@ If you would like to build for another device you can clean up your build enviro
 This can be done with the following command 
 
 ```bash
-run_cmd cleanup work_dir apktool
+erom cleanup work_dir 
 ```
 
 ## Odin Build
@@ -103,7 +103,7 @@ If you would like to build for odin flashing, do the following steps to edit you
 
 ## Updating your clone after a commit
 
-If there has been a new commit to ExtremeROM Nexus and you would like to build according to this new update, instead of recloning you can make GIT pull the new changes
+If there has been a new commit to ExtremeROM Nexus and you would like to build according to this new update, instead of recloning you can pull the new changes
 
 This can be done with the following command
 
