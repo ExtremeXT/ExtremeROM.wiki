@@ -21,6 +21,14 @@ sudo apt update && sudo apt upgrade && sudo apt install -y attr ccache clang git
 
 You may need to run this twice for it to install all of them successfully.
 
+If you are using Debian bookworm, you might need to run this command to download openjdk-11-jdk due to Debian defaulting to openjdk-17-jdk now.
+
+```bash
+echo "deb http://deb.debian.org/debian bullseye main" | sudo tee /etc/apt/sources.list.d/bullseye.list && sudo apt update
+```
+
+After running this, just run the original dependency command again.
+
 ## Clone this repo
 
 After you have got all the dependencies to install, start off by cloning this Repo with GIT
