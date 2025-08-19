@@ -1,7 +1,5 @@
 # How to get Strong Play Integrity.
 
-## ⚠️ This guide is still in progress, the information on this page is still accurate although details such as the photo walkthroughs are missing.
-
 ### This guide isn't just for ExtremeROM, it may work on others although this is the method we have tested and confirmed working on ExtremeROM.
 
 ### Requirements:
@@ -72,6 +70,6 @@ Now press the `Save` button in the bottom middle of the `Tricky Addon` menu and 
 
 ## Checking to see if everything worked
 
-To check if you have done everything correctly, download the [Play Integrity API Checker](https://play.google.com/store/apps/details?id=gr.nikolasspyr.integritycheck&hl=en_US) app from google play and press the `CHECK` button in the app
+To check if you have done everything correctly, download the [Play Integrity API Checker](https://play.google.com/store/apps/details?id=gr.nikolasspyr.integritycheck&hl=en_us) app from google play and press the `CHECK` button in the app
 
 If everything went well, all 3 should turn green with ticks!
