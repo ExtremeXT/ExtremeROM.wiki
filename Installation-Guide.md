@@ -142,14 +142,11 @@ Now that you have that command prompt open, type in `adb sideload ` and then dra
 
 ![Installation GIF tutorial](https://github.com/ExtremeXT/ExtremeROM/blob/fifteen/wiki-res/ADBSideloadTutorialGIF.gif)
 
-
- 
-
-**For version 2.0 only : Please also flash the Hotfix file that was sent in the [Telegram Group](https://t.me/ExtremeROM) to avoid random bootloops!**
-
-After this you're all done!
-
 Once the zip is finished installing press "Reboot System" and you're good to go!
+
+Now that you're done with installing, why not check out our play integrity fix guide so your device can achieve strong play integrity (this usually fixes some Google related bugs)
+
+[Play Integrity Fix Guide](https://github.com/ExtremeXT/ExtremeROM/wiki/Achieving-Strong-Play-Integrity)
 
 #
 
@@ -227,12 +224,11 @@ Now that you have that command prompt open, type in `adb sideload ` and then dra
 
 ![Installation GIF tutorial](https://github.com/ExtremeXT/ExtremeROM/blob/fifteen/wiki-res/ADBSideloadTutorialGIF.gif)
 
-Don't forget to flash this file in sideload too
- 
-
-After this you're all done!
-
 Once the zip is finished installing press "Reboot System" and you're good to go!
+
+Now that you're done with installing, why not check out our play integrity fix guide so your device can achieve strong play integrity (this usually fixes some Google related bugs)
+
+[Play Integrity Fix Guide](https://github.com/ExtremeXT/ExtremeROM/wiki/Achieving-Strong-Play-Integrity)
 
 #
 
@@ -310,14 +306,11 @@ Now that you have that command prompt open, type in `adb sideload ` and then dra
 
 ![Installation GIF tutorial](https://github.com/ExtremeXT/ExtremeROM/blob/fifteen/wiki-res/ADBSideloadTutorialGIF.gif)
 
-
- 
-
-After this you're all done!
-
 Once the zip is finished installing press "Reboot System" and you're good to go!
 
+Now that you're done with installing, why not check out our play integrity fix guide so your device can achieve strong play integrity (this usually fixes some Google related bugs)
 
+[Play Integrity Fix Guide](https://github.com/ExtremeXT/ExtremeROM/wiki/Achieving-Strong-Play-Integrity)
 
 # Galaxy S22 Series (S22, S22+ S22 Ultra)
 
@@ -393,15 +386,11 @@ Now that you have that command prompt open, type in `adb sideload ` and then dra
 
 ![Installation GIF tutorial](https://github.com/ExtremeXT/ExtremeROM/blob/fifteen/wiki-res/ADBSideloadTutorialGIF.gif)
 
-
- 
-
-After this you're all done!
-
 Once the zip is finished installing press "Reboot System" and you're good to go!
 
+Now that you're done with installing, why not check out our play integrity fix guide so your device can achieve strong play integrity (this usually fixes some Google related bugs)
 
-
+[Play Integrity Fix Guide](https://github.com/ExtremeXT/ExtremeROM/wiki/Achieving-Strong-Play-Integrity)
 
 #
 
