@@ -6,7 +6,7 @@
 
 ### [Acknowledgements](https://github.com/ExtremeXT/ExtremeROM/wiki/Acknowledgements)
 
-### [Play Integrity Fix](https://github.com/ExtremeXT/ExtremeROM/wiki/Achieving-Strong-Play-Integrity)
+### [Play Integrity Fix Guide](https://github.com/ExtremeXT/ExtremeROM/wiki/Achieving-Strong-Play-Integrity)
 
 ### [Bootloader Unlock Guide](https://github.com/ExtremeXT/ExtremeROM/wiki/Bootloader-Unlock-Guide)
 
