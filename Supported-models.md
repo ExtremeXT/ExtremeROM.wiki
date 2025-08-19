@@ -50,7 +50,7 @@ S22 Ultra      (SM-S908B)                `b0s`
 #
 ## **S23 Series**
 
-S23 FE         (SM-S711B)                `r11s` 
+S23 FE         (SM-S711B)                `r11s` (Work in progress, not yet released)
 
 #
 ### Korean S10 may also work but we cannot guarantee their stability.
