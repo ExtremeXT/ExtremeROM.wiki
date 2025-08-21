@@ -15,8 +15,13 @@ This is Linux only, I recommend using Ubuntu 24.04 LTS for this guide.
 
 Firstly, start of by installing the required dependencies.
 
+For Ubuntu/Debian based distros :
 ```bash
 sudo apt update && sudo apt upgrade && sudo apt install -y attr ccache clang git golang libbrotli-dev libgtest-dev liblz4-dev libpcre2-dev libprotobuf-dev libunwind-dev libusb-1.0-0-dev libzstd-dev lld openjdk-11-jdk protobuf-compiler zip zipalign make cmake npm lz4 brotli patchelf curl xxd bison flex
+```
+For Arch based distros :
+```bash
+sudo pacman -Syy && sudo pacman -Syu --noconfirm && sudo pacman -S --noconfirm attr ccache clang git go brotli gtest lz4 pcre2 protobuf libunwind libusb zstd lld jdk11-openjdk zip make cmake npm patchelf curl xxd bison flex && paru -S --noconfirm android-sdk-build-tools
 ```
 
 You may need to run this twice for it to install all of them successfully.
