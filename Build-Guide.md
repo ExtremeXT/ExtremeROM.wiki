@@ -23,6 +23,10 @@ For Arch based distros :
 ```bash
 sudo pacman -Syy && sudo pacman -Syu --noconfirm && sudo pacman -S --noconfirm attr ccache clang git go brotli gtest lz4 pcre2 protobuf libunwind libusb zstd lld jdk11-openjdk zip make cmake npm patchelf curl xxd bison flex && paru -S --noconfirm android-sdk-build-tools
 ```
+For Fedora based distros :
+```bash
+sudo dnf install -y attr ccache clang git golang brotli-devel gtest-devel lz4-devel pcre2-devel protobuf-devel libunwind-devel libusb1-devel libzstd-devel lld java-11-openjdk-devel protobuf-compiler zip make cmake npm lz4 brotli patchelf curl xxd bison flex
+```
 
 You may need to run this twice for it to install all of them successfully.
 
