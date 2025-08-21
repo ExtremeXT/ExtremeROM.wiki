@@ -21,7 +21,7 @@ sudo apt update && sudo apt upgrade && sudo apt install -y attr ccache clang git
 ```
 For Arch based distros :
 ```bash
-sudo pacman -Syy && sudo pacman -Syu --noconfirm && sudo pacman -S --noconfirm attr ccache clang git go brotli gtest lz4 pcre2 protobuf libunwind libusb zstd lld jdk11-openjdk zip make cmake npm patchelf curl xxd bison flex && paru -S --noconfirm android-sdk-build-tools
+sudo pacman -Sy && sudo pacman -Syu --noconfirm && sudo pacman -S --noconfirm attr ccache clang git go brotli gtest lz4 pcre2 protobuf libunwind libusb zstd lld jdk11-openjdk zip make cmake npm patchelf curl xxd bison flex && paru -S --noconfirm android-sdk-build-tools
 ```
 For Fedora based distros :
 ```bash
