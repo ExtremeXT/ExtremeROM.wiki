@@ -69,17 +69,17 @@ cd ExtremeROM
 Now that you are in your ExtremeROM folder, Setup your build environment for the device you would like to build for.
 
 ```bash
-source ./buildenv.sh [Codename]
+source buildenv.sh [Codename]
 ```
 
-If you are unsure of your codename, Please check with either `. ./buildenv.sh` or checking the [Supported Models](https://github.com/ExtremeXT/ExtremeROM/wiki/Supported-models) wiki.
+If you are unsure of your codename, Please check with either `. buildenv.sh` or checking the [Supported Models](https://github.com/ExtremeXT/ExtremeROM/wiki/Supported-models) wiki.
 
 ## Start building
 
 Now that your build environment is setup, you can start compiling it with the command below!
 
 ```bash
-erom make_rom
+m
 ```
 
 ExtremeROM Nexus should start building instantly, starting by downloading the firmwares, extracting them then making the ROM!
