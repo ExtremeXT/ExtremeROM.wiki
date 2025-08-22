@@ -17,7 +17,7 @@ Firstly, start of by installing the required dependencies.
 
 For Ubuntu/Debian based distros :
 ```bash
-sudo apt update && sudo apt upgrade && sudo apt install -y attr ccache clang git golang libbrotli-dev libgtest-dev liblz4-dev libpcre2-dev libprotobuf-dev libunwind-dev libusb-1.0-0-dev libzstd-dev lld openjdk-11-jdk protobuf-compiler zip zipalign make cmake npm lz4 brotli pcre2-utils patchelf curl xxd bison flex
+sudo apt update && sudo apt upgrade && sudo apt install -y attr ccache clang git golang libbrotli-dev libgtest-dev liblz4-dev libpcre2-dev libprotobuf-dev libunwind-dev libusb-1.0-0-dev libzstd-dev lld openjdk-11-jdk python3.12-venv protobuf-compiler zip zipalign make cmake npm lz4 brotli pcre2-utils patchelf curl xxd bison flex
 ```
 For Arch based distros :
 ```bash
@@ -78,7 +78,7 @@ cd ExtremeROM
 Now that you are in your ExtremeROM folder, Setup your build environment for the device you would like to build for.
 
 ```bash
-source buildenv.sh [Codename]
+. buildenv.sh [Codename]
 ```
 
 If you are unsure of your codename, Please check with either `. buildenv.sh` or checking the [Supported Models](https://github.com/ExtremeXT/ExtremeROM/wiki/Supported-models) wiki.
