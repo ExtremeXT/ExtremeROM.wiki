@@ -1,5 +1,3 @@
-# Welcome to the ExtremeROM Nexus wiki! 📖
-
 ## Quick-links to different parts of the wiki
 
 ### [Acknowledgements](https://github.com/ExtremeXT/ExtremeROM/wiki/Acknowledgements)
