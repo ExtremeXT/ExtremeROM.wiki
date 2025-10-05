@@ -22,8 +22,8 @@ A confirmation prompt will come up, press Enable.
 
 ## Unlocking the phone 
 
-Power off the phone phone, then hold down the Volume Up + Volume Down buttons simultaneously while connected to a PC. 
-
+[For S20 series or later] Power off the phone phone, then hold down the Volume Up + Volume Down buttons simultaneously while connected to a PC. 
+[For S10 series] Power off the phone phone, then hold down the Volume Down + Bixby buttons simultaneously while connected to a PC. 
 Once a blue screen appears, hold volume up for about 3 seconds.
 
 Press volume up and then you're done
