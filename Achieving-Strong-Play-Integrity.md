@@ -1,5 +1,7 @@
 # How to get Strong Play Integrity.
 
+## As of November 11 2025 this guide is only able to achieve Basic and Device Integrity, this is due to the keybox that was previously used expiring, this should be fixed in the future.
+
 ### This guide isn't just for ExtremeROM, it may work on others although this is the method we have tested and confirmed working on ExtremeROM.
 
 ### Requirements:
@@ -16,9 +18,7 @@ To learn more about what play integrity values mean, check on the official andro
 
 #
 
-### Lets get started!
-
-#
+# Lets get started!
 
 By default, ExtremeROM only meets the basic integrity requirements. But if you are having issues with integrity, follow this guide
 
