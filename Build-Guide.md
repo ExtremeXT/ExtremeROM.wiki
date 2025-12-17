@@ -119,6 +119,21 @@ git fetch origin && git pull origin fifteen && git submodule update --init --rec
 
 Now Cleanup and you can build!
 
+
+## Building with older firmware
+
+As of September 2025, Samsung has removed the option to unlock the bootloader on any device that got the OneUi 8 update
+
+As for ExtremeROM, this has affected the Galaxy S21 FE, S22, S22+ and S22 Ultra
+
+If you want to build for these devices, you will need to use older firmware based on OneUi 7
+
+For the Galaxy S22 series this is FYI3 (S901BXXSIFYI3, S906BXXSIFYI3 and S908BXXSIFYI3)
+
+For the Galaxy S21 FE this is GYI3 (G990EXXSIGYI3)
+
+*psa this is not finished, i will finish this part when i have the chance (12/17/2025)
+
 #
 Thats all for now :)
 
