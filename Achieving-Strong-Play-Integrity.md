@@ -1,6 +1,6 @@
 # How to get Strong Play Integrity.
 
-## As of November 11 2025 this guide is only able to achieve Basic and Device Integrity, this is due to the keybox that was previously used expiring, this should be fixed in the future.
+## Recently, Google has been cracking down on Play Integrity fixes and banning keyboxes. Every now and then check with the integrity checker app if you meet 3 ticks still and if you don't just follow the guide again from [here](https://github.com/ExtremeXT/ExtremeROM/wiki/Achieving-Strong-Play-Integrity).
 
 ### This guide isn't just for ExtremeROM, it may work on others although this is the method we have tested and confirmed working on ExtremeROM.
 
